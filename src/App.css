@@ -1,0 +1,123 @@
+body {
+  margin: 20px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:rgb(211, 122, 151);          
+  font-family: Arial, sans-serif;
+  color: wheat;             
+}
+
+
+.app {
+  width: 90%;
+  max-width: 1000px;
+  height: 90%;
+  background: yellowgreen;          
+  border-radius: 12px;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.6);
+  overflow: hidden;
+
+  display: grid;
+  grid-template-rows: 180px auto 90px;
+}
+
+
+.header {
+  background: linear-gradient(90deg, black,#333);
+  color: wheat;
+}
+
+
+.footer {
+  background: linear-gradient(90deg, black,#333);
+  color: wheat;
+}
+
+
+
+.section {
+  padding: 50px;
+  overflow: auto;
+  background: #2a2a2a;
+}
+
+
+
+.section table {
+  width: 200%;
+  border-collapse: collapse;
+  background: #1f1f1f;
+  color: wheat;               
+}
+
+.section table thead {
+  background: black;
+  color: #ffffff;
+}
+
+.section table tbody tr {
+  background: #2a2a2a;
+}
+
+.section table tbody tr:nth-child(even) {
+  background: #333333;          
+}
+
+.section table tbody tr:hover {
+  background: #3a3a3a;          
+}
+
+.section table th,
+.section table td {
+  border: 4px solid #444;
+  padding: 10px 8px;
+  text-align: left;
+  color: wheat;          
+
+
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+
+
+.overlay .popup {
+  width: 600px;
+  height: 400px;
+  background: #2a2a2a;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+  overflow: hidden;
+
+  display: grid;
+  grid-template-rows: 40px auto 20px;
+  color: #e0e0e0;
+}
+
+
+.overlay .popup .popupHeader {
+  background: paleturquoise;
+  color: #ffffff;
+}
+
+
+.overlay .popup .popupFooter {
+  background: #333;
+}
+
+
+.overlay .popup p {
+  display: grid;
+  grid-template-columns: 150px auto;
+  gap: 10px;
+  margin: 8px 0;
+}
